@@ -25,10 +25,11 @@ dependencies {
 }
 
 processResources {
-    inputs.property "version", project.version
+    def modVer = project.version
+    inputs.property "version", modVer
 
     filesMatching("fabric.mod.json") {
-        expand "version": project.version
+        expand "version": modVer
     }
 }
 
