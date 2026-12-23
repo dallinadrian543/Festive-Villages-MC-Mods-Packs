@@ -1,0 +1,6 @@
+{
+  "name": "Festive Villages Mod Studio",
+  "description": "Minecraft NeoForge mod, Bedrock Resource and Behavior Packs, Geyser mappings, and parallel GitHub Actions build pipeline with public-domain Christmas music and procedural pixel-art textures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
