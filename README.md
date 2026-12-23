@@ -42,7 +42,7 @@ All included melodies and synthesized recordings are strictly **100% public-doma
 Push to `main` or push a version tag (`v1.0.0`) to trigger **4 parallel build jobs** plus a fan-in release job in `.github/workflows/build.yml` (with GitHub Actions/Gradle caching disabled):
 
 1. **`build-neoforge`** — Synthesizes `.ogg` audio and entity overlay PNGs via Python/ffmpeg, sets up Java 25 + Gradle 9.4, and compiles the NeoForge 26.* server/client `.jar`.
-2. **`build-fabric-client`** — Synthesizes `.ogg` audio and entity overlay PNGs, sets up Java 25 + Gradle 9.4 + Loom 1.20.2, and compiles the Fabric Client 26.* `.jar`.
+2. **`build-fabric-client`** — Synthesizes `.ogg` audio and entity overlay PNGs, sets up Java 25 + Gradle 9.9 + Loom 1.20.2, and compiles the Fabric Client 26.* `.jar`.
 3. **`build-bedrock-packs`** — Generates `.ogg` audio, validates all JSON manifests/items/particles, packages `FestiveVillages_RP.mcpack`, `FestiveVillages_BP.mcpack`, and the combined `FestiveVillages.mcaddon`.
 4. **`build-geyser-bundle`** — Validates and bundles `geyser-config/custom_mappings/festive_villages.json` and setup docs.
 5. **`release-bundle`** — Waits for all four parallel jobs, writes `SHA256SUMS.txt`, and publishes a GitHub Release on tags.
