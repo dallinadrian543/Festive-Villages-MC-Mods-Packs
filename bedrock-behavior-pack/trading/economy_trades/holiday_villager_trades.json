@@ -1,0 +1,48 @@
+{
+  "tiers": [
+    {
+      "total_exp_required": 0,
+      "groups": [
+        {
+          "num_to_select": 2,
+          "trades": [
+            {
+              "wants": [{ "item": "minecraft:emerald", "quantity": 3 }],
+              "gives": [{ "item": "festivevillages:santa_hat", "quantity": 1 }],
+              "max_uses": 12,
+              "trader_exp": 4
+            },
+            {
+              "wants": [{ "item": "minecraft:emerald", "quantity": 1 }],
+              "gives": [{ "item": "festivevillages:holiday_cookie", "quantity": 6 }],
+              "max_uses": 16,
+              "trader_exp": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "total_exp_required": 10,
+      "groups": [
+        {
+          "num_to_select": 2,
+          "trades": [
+            {
+              "wants": [{ "item": "minecraft:emerald", "quantity": 6 }],
+              "gives": [{ "item": "festivevillages:gift_box", "quantity": 1 }],
+              "max_uses": 8,
+              "trader_exp": 8
+            },
+            {
+              "wants": [{ "item": "minecraft:emerald", "quantity": 10 }],
+              "gives": [{ "item": "festivevillages:music_disc_jingle_bells", "quantity": 1 }],
+              "max_uses": 4,
+              "trader_exp": 12
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

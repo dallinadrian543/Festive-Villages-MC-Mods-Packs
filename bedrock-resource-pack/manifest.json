@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Festive Villages Resource Pack",
+    "description": "Santa hats, festive mob sweaters, public-domain Christmas discs, humming audio, and confetti particles for Geyser + Bedrock.",
+    "uuid": "9c3d41a2-7b4e-4e85-b102-8f6a1901c201",
+    "version": [1, 0, 0],
+    "min_engine_version": [26, 0, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "d84f72c9-1a55-43f9-9c21-6e2b4a02c202",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "4a7e19b0-2c3d-4f66-a812-3b9e5f03d301",
+      "version": [1, 0, 0]
+    }
+  ]
+}

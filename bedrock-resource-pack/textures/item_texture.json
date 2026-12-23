@@ -1,0 +1,15 @@
+{
+  "resource_pack_name": "festivevillages",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "santa_hat": { "textures": "textures/items/santa_hat" },
+    "coal_sword": { "textures": "textures/items/coal_sword" },
+    "coal_axe": { "textures": "textures/items/coal_axe" },
+    "gift_box": { "textures": "textures/items/gift_box" },
+    "holiday_cookie": { "textures": "textures/items/holiday_cookie" },
+    "music_disc_jingle_bells": { "textures": "textures/items/music_disc_jingle_bells" },
+    "music_disc_silent_night": { "textures": "textures/items/music_disc_silent_night" },
+    "music_disc_we_wish_you": { "textures": "textures/items/music_disc_we_wish_you" },
+    "music_disc_deck_the_halls": { "textures": "textures/items/music_disc_deck_the_halls" }
+  }
+}

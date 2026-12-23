@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "festivevillages",
+  "version": "${version}",
+  "name": "Festive Villages (Fabric Client)",
+  "description": "Client-side visuals, public-domain Christmas audio, Santa hats, festive mob sweaters, and confetti particles for joining Festive Villages 26.* servers.",
+  "authors": [
+    "Festive Villages Contributors"
+  ],
+  "license": "MIT",
+  "icon": "assets/festivevillages/pack_icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.yuletide.festivevillages.fabric.FestiveVillagesFabricClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.0",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

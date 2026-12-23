@@ -1,0 +1,37 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "festivevillages.villager.hum_jingle": {
+      "category": "neutral",
+      "sounds": [{ "name": "sounds/villager/hum_jingle", "volume": 0.45 }]
+    },
+    "festivevillages.villager.hum_deck": {
+      "category": "neutral",
+      "sounds": [{ "name": "sounds/villager/hum_deck", "volume": 0.45 }]
+    },
+    "festivevillages.event.gift_chime": {
+      "category": "neutral",
+      "sounds": [{ "name": "sounds/event/gift_chime", "volume": 0.85 }]
+    },
+    "festivevillages.event.confetti_pop": {
+      "category": "neutral",
+      "sounds": [{ "name": "sounds/event/confetti_pop", "volume": 1.0 }]
+    },
+    "festivevillages.music.jingle_bells": {
+      "category": "record",
+      "sounds": [{ "name": "sounds/music/jingle_bells", "stream": true }]
+    },
+    "festivevillages.music.silent_night": {
+      "category": "record",
+      "sounds": [{ "name": "sounds/music/silent_night", "stream": true }]
+    },
+    "festivevillages.music.we_wish_you": {
+      "category": "record",
+      "sounds": [{ "name": "sounds/music/we_wish_you", "stream": true }]
+    },
+    "festivevillages.music.deck_the_halls": {
+      "category": "record",
+      "sounds": [{ "name": "sounds/music/deck_the_halls", "stream": true }]
+    }
+  }
+}

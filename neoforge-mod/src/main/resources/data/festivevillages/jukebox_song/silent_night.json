@@ -1,0 +1,6 @@
+{
+  "comparator_output": 13,
+  "description": { "translate": "jukebox_song.festivevillages.silent_night" },
+  "length_in_seconds": 42.0,
+  "sound_event": "festivevillages:music_disc.silent_night"
+}

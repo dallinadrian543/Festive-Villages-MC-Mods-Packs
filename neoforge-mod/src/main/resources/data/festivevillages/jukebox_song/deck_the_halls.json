@@ -1,0 +1,6 @@
+{
+  "comparator_output": 15,
+  "description": { "translate": "jukebox_song.festivevillages.deck_the_halls" },
+  "length_in_seconds": 34.0,
+  "sound_event": "festivevillages:music_disc.deck_the_halls"
+}

@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Festive Villages Behavior Pack",
+    "description": "Server-authoritative holiday AI, starter Santa hats, coal weapons, festive mob outfits, trades, and 10-second confetti chickens.",
+    "uuid": "4a7e19b0-2c3d-4f66-a812-3b9e5f03d301",
+    "version": [1, 0, 0],
+    "min_engine_version": [26, 0, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "2f6c11e3-9e08-4f42-b45a-1c7d8e04d302",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7b2a44d5-6a12-4090-a771-9e1f2c05d303",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "9c3d41a2-7b4e-4e85-b102-8f6a1901c201",
+      "version": [1, 0, 0]
+    }
+  ]
+}

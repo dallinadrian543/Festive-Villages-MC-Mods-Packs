@@ -1,0 +1,71 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:carved_pumpkin": [
+      {
+        "name": "festivevillages:santa_hat",
+        "custom_model_data": 122501,
+        "display_name": "Santa Hat",
+        "icon": "santa_hat",
+        "allow_offhand": false,
+        "tags": ["minecraft:hat"]
+      }
+    ],
+    "minecraft:iron_sword": [
+      {
+        "name": "festivevillages:coal_sword",
+        "custom_model_data": 122502,
+        "display_name": "Coal Sword (From Santa)",
+        "icon": "coal_sword"
+      }
+    ],
+    "minecraft:iron_axe": [
+      {
+        "name": "festivevillages:coal_axe",
+        "custom_model_data": 122503,
+        "display_name": "Coal Axe (From Santa)",
+        "icon": "coal_axe"
+      }
+    ],
+    "minecraft:chest": [
+      {
+        "name": "festivevillages:gift_box",
+        "custom_model_data": 122504,
+        "display_name": "Holiday Gift Box",
+        "icon": "gift_box"
+      }
+    ],
+    "minecraft:music_disc_13": [
+      {
+        "name": "festivevillages:music_disc_jingle_bells",
+        "custom_model_data": 122510,
+        "display_name": "Music Disc — Jingle Bells",
+        "icon": "music_disc_jingle_bells"
+      }
+    ],
+    "minecraft:music_disc_cat": [
+      {
+        "name": "festivevillages:music_disc_silent_night",
+        "custom_model_data": 122511,
+        "display_name": "Music Disc — Silent Night",
+        "icon": "music_disc_silent_night"
+      }
+    ],
+    "minecraft:music_disc_blocks": [
+      {
+        "name": "festivevillages:music_disc_we_wish_you",
+        "custom_model_data": 122512,
+        "display_name": "Music Disc — We Wish You a Merry Christmas",
+        "icon": "music_disc_we_wish_you"
+      }
+    ],
+    "minecraft:music_disc_chirp": [
+      {
+        "name": "festivevillages:music_disc_deck_the_halls",
+        "custom_model_data": 122513,
+        "display_name": "Music Disc — Deck the Halls",
+        "icon": "music_disc_deck_the_halls"
+      }
+    ]
+  }
+}
