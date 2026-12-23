@@ -1,0 +1,1058 @@
+Run gradle build --no-daemon
+
+Welcome to Gradle 9.4.0!
+
+Here are the highlights of this release:
+ - Java 26 support
+ - Non-class-based JVM tests
+ - Enhanced console progress bar
+
+For more details see https://docs.gradle.org/9.4.0/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: build
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+
+> Task :processTestResources NO-SOURCE
+> Task :jarJar NO-SOURCE
+> Task :processResources
+
+> Task :createMinecraftArtifacts
+Loaded 127 artifacts from /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+*** Started working on downloadManifest
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+ ✓ Completed downloadManifest in 0.34s
+*** Started working on downloadJson
+  ↓ https://piston-meta.mojang.com/mc/game/version_manifest_v2.json
+  ↓ https://piston-meta.mojang.com/v1/packages/4607379d733dc2fdf463c113091332f5549dde54/26.1.json
+ ✓ Completed downloadJson in 0.06s
+*** Started working on downloadClient
+*** Started working on downloadServer
+  ↓ https://piston-data.mojang.com/v1/objects/191771837687b766537a8c4607cb6fad79c533a1/client.jar
+  ↓ https://piston-data.mojang.com/v1/objects/3872a7f07a1a595e651aef8b058dfc2bb3772f46/server.jar
+ ✓ Completed downloadClient in 0.80s
+ ✓ Completed downloadServer in 1.18s
+*** Started working on preProcessJar
+ ↳ Running external tool net.neoforged.installertools:installertools:4.0.16:fatjar
+ ✓ Completed preProcessJar in 3.65s
+*** Started working on binaryPatch
+  WARNING: net.neoforged.installertools:binarypatcher:4.0.12:fatjar is not present in the artifact manifest
+  ↓ https://maven.neoforged.net/releases/net/neoforged/installertools/binarypatcher/4.0.12/binarypatcher-4.0.12-fatjar.jar
+ ↳ Running external tool net.neoforged.installertools:binarypatcher:4.0.12:fatjar
+ ✓ Completed binaryPatch in 3.74s
+*** Started working on copyUnpatchedClasses
+ ✓ Completed copyUnpatchedClasses in 2.85s
+*** Started working on applyDevTransforms
+ ↳ Running external tool net.neoforged.installertools:installertools:4.0.12:fatjar
+ ✓ Completed applyDevTransforms in 3.18s
+Total runtime: 15.69s
+
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:12: error: cannot find symbol
+
+import net.minecraft.world.entity.animal.Chicken;
+> Task :compileJava
+                                        ^
+  symbol:   class Chicken
+  location: package net.minecraft.world.entity.animal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:13: error: cannot find symbol
+import net.minecraft.world.entity.animal.Sheep;
+                                        ^
+  symbol:   class Sheep
+  location: package net.minecraft.world.entity.animal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:14: error: cannot find symbol
+import net.minecraft.world.entity.animal.Wolf;
+                                        ^
+  symbol:   class Wolf
+  location: package net.minecraft.world.entity.animal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:16: error: cannot find symbol
+import net.minecraft.world.entity.monster.Pillager;
+                                         ^
+  symbol:   class Pillager
+  location: package net.minecraft.world.entity.monster
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:17: error: cannot find symbol
+import net.minecraft.world.entity.monster.Vindicator;
+                                         ^
+  symbol:   class Vindicator
+  location: package net.minecraft.world.entity.monster
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:18: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:174: error: cannot find symbol
+    private static void triggerConfettiBurst(ServerLevel level, Chicken chicken) {
+                                                                ^
+  symbol:   class Chicken
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:3: error: cannot find symbol
+import net.minecraft.world.entity.npc.VillagerProfession;
+                                     ^
+  symbol:   class VillagerProfession
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:9: error: cannot find symbol
+import net.neoforged.neoforge.event.village.VillagerTradesEvent;
+                                           ^
+  symbol:   class VillagerTradesEvent
+  location: package net.neoforged.neoforge.event.village
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:10: error: cannot find symbol
+import net.neoforged.neoforge.event.village.WandererTradesEvent;
+                                           ^
+  symbol:   class WandererTradesEvent
+  location: package net.neoforged.neoforge.event.village
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:15: error: cannot find symbol
+    public static void onVillagerTrades(VillagerTradesEvent event) {
+                                        ^
+  symbol:   class VillagerTradesEvent
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:70: error: cannot find symbol
+    public static void onWandererTrades(WandererTradesEvent event) {
+                                        ^
+  symbol:   class WandererTradesEvent
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerGiftGoal.java:8: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerGiftGoal.java:19: error: cannot find symbol
+    private final Villager villager;
+                  ^
+  symbol:   class Villager
+  location: class VillagerGiftGoal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerGiftGoal.java:23: error: cannot find symbol
+    public VillagerGiftGoal(Villager villager) {
+                            ^
+  symbol:   class Villager
+  location: class VillagerGiftGoal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerDanceGoal.java:7: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerDanceGoal.java:13: error: cannot find symbol
+    private final Villager villager;
+                  ^
+  symbol:   class Villager
+  location: class VillagerDanceGoal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerDanceGoal.java:18: error: cannot find symbol
+    public VillagerDanceGoal(Villager villager) {
+                             ^
+  symbol:   class Villager
+  location: class VillagerDanceGoal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerHumGoal.java:8: error: cannot find symbol
+import net.minecraft.world.entity.npc.Villager;
+                                     ^
+  symbol:   class Villager
+  location: package net.minecraft.world.entity.npc
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerHumGoal.java:13: error: cannot find symbol
+    private final Villager villager;
+                  ^
+  symbol:   class Villager
+  location: class VillagerHumGoal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerHumGoal.java:16: error: cannot find symbol
+    public VillagerHumGoal(Villager villager) {
+                           ^
+  symbol:   class Villager
+  location: class VillagerHumGoal
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:8: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:23: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class GiftBoxItem
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:7: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:10: error: cannot find symbol
+import net.minecraft.world.item.Equipable;
+                               ^
+  symbol:   class Equipable
+  location: package net.minecraft.world.item
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:18: error: cannot find symbol
+public class SantaHatItem extends Item implements Equipable {
+                                                  ^
+  symbol: class Equipable
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:29: error: cannot find symbol
+    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+           ^
+  symbol:   class InteractionResultHolder
+  location: class SantaHatItem
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:8: error: cannot find symbol
+import net.minecraft.resources.ResourceLocation;
+                              ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.resources
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:13: error: cannot find symbol
+    private static final ResourceLocation SANTA_COAT =
+                         ^
+  symbol:   class ResourceLocation
+  location: class SantaHatLayer<T,M>
+  where T,M are type-variables:
+    T extends LivingEntity declared in class SantaHatLayer
+    M extends EntityModel<T> declared in class SantaHatLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:8: error: cannot find symbol
+import net.minecraft.resources.ResourceLocation;
+                              ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.resources
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:13: error: cannot find symbol
+    private final ResourceLocation sweaterTexture;
+                  ^
+  symbol:   class ResourceLocation
+  location: class FestiveOutfitLayer<T,M>
+  where T,M are type-variables:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+    M extends EntityModel<T> declared in class FestiveOutfitLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModSounds.java:4: error: cannot find symbol
+import net.minecraft.resources.ResourceLocation;
+                              ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.resources
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:5: error: cannot find symbol
+import net.minecraft.resources.ResourceLocation;
+                              ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.resources
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:11: error: cannot find symbol
+import net.minecraft.world.item.SwordItem;
+                               ^
+  symbol:   class SwordItem
+  location: package net.minecraft.world.item
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:12: error: cannot find symbol
+import net.minecraft.world.item.Tiers;
+                               ^
+  symbol:   class Tiers
+  location: package net.minecraft.world.item
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:35: error: cannot find symbol
+    public static final DeferredItem<SwordItem> COAL_SWORD = ITEMS.register("coal_sword",
+                                     ^
+  symbol:   class SwordItem
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:14: error: cannot find symbol
+@EventBusSubscriber(modid = FestiveVillagesMod.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                       ^
+  symbol:   method bus()
+  location: @interface EventBusSubscriber
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:14: error: cannot find symbol
+@EventBusSubscriber(modid = FestiveVillagesMod.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                               ^
+  symbol:   variable Bus
+  location: @interface EventBusSubscriber
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:65: error: bad operand type Optional<Boolean> for unary operator '!'
+        if (!player.getPersistentData().getBoolean(NBT_PLAYER_HAT_GIVEN)) {
+            ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:83: error: cannot find symbol
+        if (entity instanceof Villager villager) {
+                              ^
+  symbol:   class Villager
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:99: error: cannot find symbol
+        if ((entity instanceof Monster || entity instanceof Pillager)
+                                                            ^
+  symbol:   class Pillager
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:100: error: bad operand type Optional<Boolean> for unary operator '!'
+                && !entity.getPersistentData().getBoolean(NBT_INIT)) {
+                   ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:103: error: cannot find symbol
+                ItemStack coalWeapon = mob instanceof Vindicator
+                                                      ^
+  symbol:   class Vindicator
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:115: error: cannot find symbol
+        if (entity instanceof Chicken chicken && FestiveConfig.CHICKEN_CONFETTI_ENABLED.get()) {
+                              ^
+  symbol:   class Chicken
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:123: error: bad operand type Optional<Boolean> for unary operator '!'
+        if (entity instanceof Animal animal && !animal.getPersistentData().getBoolean(NBT_INIT)) {
+                                               ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:127: error: cannot find symbol
+            if (animal instanceof Sheep sheep) {
+                                  ^
+  symbol:   class Sheep
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:134: error: cannot find symbol
+            if (animal instanceof Wolf wolf) {
+                                  ^
+  symbol:   class Wolf
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:155: error: cannot find symbol
+        if (event.getEntity() instanceof Chicken chicken && FestiveConfig.CHICKEN_CONFETTI_ENABLED.get()) {
+                                         ^
+  symbol:   class Chicken
+  location: class ModEvents
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:163: error: incompatible types: Vector3f cannot be converted to int
+                serverLevel.sendParticles(new DustParticleOptions(color, 1.1f),
+                                                                  ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:188: error: incompatible types: Vector3f cannot be converted to int
+            level.sendParticles(new DustParticleOptions(color, 1.6f),
+                                                        ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:17: error: cannot find symbol
+        VillagerProfession profession = event.getType();
+        ^
+  symbol:   class VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:26: error: cannot find symbol
+        if (profession == VillagerProfession.SHEPHERD || profession == VillagerProfession.LEATHERWORKER) {
+                          ^
+  symbol:   variable VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:26: error: cannot find symbol
+        if (profession == VillagerProfession.SHEPHERD || profession == VillagerProfession.LEATHERWORKER) {
+                                                                       ^
+  symbol:   variable VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:39: error: cannot find symbol
+        if (profession == VillagerProfession.FARMER) {
+                          ^
+  symbol:   variable VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:47: error: cannot find symbol
+        if (profession == VillagerProfession.LIBRARIAN || profession == VillagerProfession.CLERIC) {
+                          ^
+  symbol:   variable VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:47: error: cannot find symbol
+        if (profession == VillagerProfession.LIBRARIAN || profession == VillagerProfession.CLERIC) {
+                                                                        ^
+  symbol:   variable VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:54: error: switch has both boolean values and a default label
+                        default -> ModItems.DISC_DECK_THE_HALLS.get();
+                        ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:60: error: cannot find symbol
+        if (profession == VillagerProfession.WEAPONSMITH) {
+                          ^
+  symbol:   variable VillagerProfession
+  location: class ModTrades
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:25: error: isClientSide has private access in Level
+        if (!level.isClientSide && level instanceof ServerLevel serverLevel) {
+                  ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:26: error: random has protected access in Level
+            ItemStack reward = pickGift(level.random);
+                                             ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:31: error: random has protected access in Level
+                    SoundSource.PLAYERS, 0.9f, 1.0f + level.random.nextFloat() * 0.2f);
+                                                           ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:40: error: cannot find symbol
+        return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+               ^
+  symbol:   variable InteractionResultHolder
+  location: class GiftBoxItem
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:23: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:30: error: cannot find symbol
+        return this.swapWithEquipmentSlot(this, level, player, hand);
+                   ^
+  symbol: method swapWithEquipmentSlot(SantaHatItem,Level,Player,InteractionHand)
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:33: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:12: error: type argument T#1 is not within bounds of type-variable T#2
+public class SantaHatLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                         ^
+  where T#1,T#2 are type-variables:
+    T#1 extends LivingEntity declared in class SantaHatLayer
+    T#2 extends EntityRenderState declared in class EntityModel
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:12: error: type argument T is not within bounds of type-variable S
+public class SantaHatLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                                                 ^
+  where T,S are type-variables:
+    T extends LivingEntity declared in class SantaHatLayer
+    S extends EntityRenderState declared in class RenderLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:12: error: SantaHatLayer is not abstract and does not override abstract method submit(PoseStack,SubmitNodeCollector,int,T,float,float) in RenderLayer
+public class SantaHatLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+       ^
+  where T is a type-variable:
+    T extends LivingEntity declared in class SantaHatLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:14: error: cannot find symbol
+            ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, "textures/entity/villager/santa_coat.png");
+            ^
+  symbol:   variable ResourceLocation
+  location: class SantaHatLayer<T,M>
+  where T,M are type-variables:
+    T extends LivingEntity declared in class SantaHatLayer
+    M extends EntityModel<T> declared in class SantaHatLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:16: error: type argument T is not within bounds of type-variable S
+    public SantaHatLayer(RenderLayerParent<T, M> parent) {
+                                           ^
+  where T,S are type-variables:
+    T extends LivingEntity declared in class SantaHatLayer
+    S extends EntityRenderState declared in interface RenderLayerParent
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:20: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:25: error: incompatible types: cannot infer type-variable(s) S
+        renderColoredCutoutModel(this.getParentModel(), SANTA_COAT, poseStack, buffer,
+                                ^
+    (argument mismatch; MultiBufferSource cannot be converted to SubmitNodeCollector)
+  where S is a type-variable:
+    S extends LivingEntityRenderState declared in method <S>renderColoredCutoutModel(Model<? super S>,Identifier,PoseStack,SubmitNodeCollector,int,S,int,int)
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:20: error: cannot infer type arguments for SantaHatLayer<>
+            villagerRenderer.addLayer(new SantaHatLayer<>(villagerRenderer));
+                                      ^
+  reason: inference variable T has incompatible bounds
+    equality constraints: VillagerRenderState
+    upper bounds: LivingEntity
+  where T is a type-variable:
+    T extends LivingEntity declared in class SantaHatLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:23: error: cannot infer type arguments for FestiveOutfitLayer<>
+            cowRenderer.addLayer(new FestiveOutfitLayer<>(cowRenderer, "cow"));
+                                 ^
+  reason: inference variable T has incompatible bounds
+    equality constraints: CowRenderState
+    upper bounds: LivingEntity
+  where T is a type-variable:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:26: error: cannot infer type arguments for FestiveOutfitLayer<>
+            sheepRenderer.addLayer(new FestiveOutfitLayer<>(sheepRenderer, "sheep"));
+                                   ^
+  reason: inference variable T has incompatible bounds
+    equality constraints: SheepRenderState
+    upper bounds: LivingEntity
+  where T is a type-variable:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:29: error: cannot infer type arguments for FestiveOutfitLayer<>
+            pigRenderer.addLayer(new FestiveOutfitLayer<>(pigRenderer, "pig"));
+                                 ^
+  reason: inference variable T has incompatible bounds
+    equality constraints: PigRenderState
+    upper bounds: LivingEntity
+  where T is a type-variable:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:12: error: type argument T#1 is not within bounds of type-variable T#2
+public class FestiveOutfitLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                              ^
+  where T#1,T#2 are type-variables:
+    T#1 extends LivingEntity declared in class FestiveOutfitLayer
+    T#2 extends EntityRenderState declared in class EntityModel
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:12: error: type argument T is not within bounds of type-variable S
+public class FestiveOutfitLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                                                      ^
+  where T,S are type-variables:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+    S extends EntityRenderState declared in class RenderLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:12: error: FestiveOutfitLayer is not abstract and does not override abstract method submit(PoseStack,SubmitNodeCollector,int,T,float,float) in RenderLayer
+public class FestiveOutfitLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+       ^
+  where T is a type-variable:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:15: error: type argument T is not within bounds of type-variable S
+    public FestiveOutfitLayer(RenderLayerParent<T, M> parent, String mobKey) {
+                                                ^
+  where T,S are type-variables:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+    S extends EntityRenderState declared in interface RenderLayerParent
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:17: error: cannot find symbol
+        this.sweaterTexture = ResourceLocation.fromNamespaceAndPath(
+                              ^
+  symbol:   variable ResourceLocation
+  location: class FestiveOutfitLayer<T,M>
+  where T,M are type-variables:
+    T extends LivingEntity declared in class FestiveOutfitLayer
+    M extends EntityModel<T> declared in class FestiveOutfitLayer
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:21: error: method does not override or implement a method from a supertype
+    @Override
+    ^
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:26: error: incompatible types: cannot infer type-variable(s) S
+        renderColoredCutoutModel(this.getParentModel(), sweaterTexture, poseStack, buffer,
+                                ^
+    (argument mismatch; MultiBufferSource cannot be converted to SubmitNodeCollector)
+  where S is a type-variable:
+    S extends LivingEntityRenderState declared in method <S>renderColoredCutoutModel(Model<? super S>,Identifier,PoseStack,SubmitNodeCollector,int,S,int,int)
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModSounds.java:33: error: cannot find symbol
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, name);
+        ^
+  symbol:   class ResourceLocation
+  location: class ModSounds
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModSounds.java:33: error: cannot find symbol
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, name);
+                              ^
+  symbol:   variable ResourceLocation
+  location: class ModSounds
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:32: error: cannot find symbol
+                    .fast()
+                    ^
+  symbol:   method fast()
+  location: class Builder
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:36: error: cannot find symbol
+            () -> new SwordItem(Tiers.IRON, new Item.Properties()
+                      ^
+  symbol:   class SwordItem
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:36: error: cannot find symbol
+            () -> new SwordItem(Tiers.IRON, new Item.Properties()
+                                ^
+  symbol:   variable Tiers
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:38: error: cannot find symbol
+                    .attributes(SwordItem.createAttributes(Tiers.IRON, 2, -2.4f))));
+                                                           ^
+  symbol:   variable Tiers
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:38: error: cannot find symbol
+                    .attributes(SwordItem.createAttributes(Tiers.IRON, 2, -2.4f))));
+                                ^
+  symbol:   variable SwordItem
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:41: error: cannot find symbol
+            () -> new AxeItem(Tiers.IRON, new Item.Properties()
+                              ^
+  symbol:   variable Tiers
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:43: error: cannot find symbol
+                    .attributes(AxeItem.createAttributes(Tiers.IRON, 5.0f, -3.1f))));
+                                                         ^
+  symbol:   variable Tiers
+  location: class ModItems
+/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:53: error: cannot find symbol
+                ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, songName)
+                ^
+  symbol:   variable ResourceLocation
+  location: class ModItems
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+93 errors
+
+
+FAILURE: Build failed with an exception.
+> Task :compileJava FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798001304196.json
+
+
+* What went wrong:
+[Incubating] Problems report is available at: file:///home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/build/reports/problems/problems-report.html
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:65: error: bad operand type Optional<Boolean> for unary operator '!'
+          if (!player.getPersistentData().getBoolean(NBT_PLAYER_HAT_GIVEN)) {
+              ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:100: error: bad operand type Optional<Boolean> for unary operator '!'
+                  && !entity.getPersistentData().getBoolean(NBT_INIT)) {
+                     ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:123: error: bad operand type Optional<Boolean> for unary operator '!'
+          if (entity instanceof Animal animal && !animal.getPersistentData().getBoolean(NBT_INIT)) {
+                                                 ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:30: error: cannot find symbol
+          return this.swapWithEquipmentSlot(this, level, player, hand);
+                     ^
+    symbol: method swapWithEquipmentSlot(SantaHatItem,Level,Player,InteractionHand)
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:54: error: switch has both boolean values and a default label
+                          default -> ModItems.DISC_DECK_THE_HALLS.get();
+                          ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:12: error: SantaHatLayer is not abstract and does not override abstract method submit(PoseStack,SubmitNodeCollector,int,T,float,float) in RenderLayer
+  public class SantaHatLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+         ^
+    where T is a type-variable:
+      T extends LivingEntity declared in class SantaHatLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:12: error: FestiveOutfitLayer is not abstract and does not override abstract method submit(PoseStack,SubmitNodeCollector,int,T,float,float) in RenderLayer
+  public class FestiveOutfitLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+         ^
+    where T is a type-variable:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:163: error: incompatible types: Vector3f cannot be converted to int
+                  serverLevel.sendParticles(new DustParticleOptions(color, 1.1f),
+                                                                    ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:188: error: incompatible types: Vector3f cannot be converted to int
+              level.sendParticles(new DustParticleOptions(color, 1.6f),
+                                                          ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:25: error: incompatible types: cannot infer type-variable(s) S
+          renderColoredCutoutModel(this.getParentModel(), SANTA_COAT, poseStack, buffer,
+                                  ^
+      (argument mismatch; MultiBufferSource cannot be converted to SubmitNodeCollector)
+    where S is a type-variable:
+      S extends LivingEntityRenderState declared in method <S>renderColoredCutoutModel(Model<? super S>,Identifier,PoseStack,SubmitNodeCollector,int,S,int,int)
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:26: error: incompatible types: cannot infer type-variable(s) S
+          renderColoredCutoutModel(this.getParentModel(), sweaterTexture, poseStack, buffer,
+                                  ^
+      (argument mismatch; MultiBufferSource cannot be converted to SubmitNodeCollector)
+    where S is a type-variable:
+      S extends LivingEntityRenderState declared in method <S>renderColoredCutoutModel(Model<? super S>,Identifier,PoseStack,SubmitNodeCollector,int,S,int,int)
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:12: error: cannot find symbol
+  import net.minecraft.world.entity.animal.Chicken;
+                                          ^
+    symbol:   class Chicken
+    location: package net.minecraft.world.entity.animal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:13: error: cannot find symbol
+  import net.minecraft.world.entity.animal.Sheep;
+                                          ^
+    symbol:   class Sheep
+    location: package net.minecraft.world.entity.animal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:14: error: cannot find symbol
+  import net.minecraft.world.entity.animal.Wolf;
+                                          ^
+    symbol:   class Wolf
+    location: package net.minecraft.world.entity.animal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:16: error: cannot find symbol
+  import net.minecraft.world.entity.monster.Pillager;
+                                           ^
+    symbol:   class Pillager
+    location: package net.minecraft.world.entity.monster
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:17: error: cannot find symbol
+  import net.minecraft.world.entity.monster.Vindicator;
+                                           ^
+    symbol:   class Vindicator
+    location: package net.minecraft.world.entity.monster
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:18: error: cannot find symbol
+  import net.minecraft.world.entity.npc.Villager;
+                                       ^
+    symbol:   class Villager
+    location: package net.minecraft.world.entity.npc
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:174: error: cannot find symbol
+      private static void triggerConfettiBurst(ServerLevel level, Chicken chicken) {
+                                                                  ^
+    symbol:   class Chicken
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:3: error: cannot find symbol
+  import net.minecraft.world.entity.npc.VillagerProfession;
+                                       ^
+    symbol:   class VillagerProfession
+    location: package net.minecraft.world.entity.npc
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:9: error: cannot find symbol
+  import net.neoforged.neoforge.event.village.VillagerTradesEvent;
+                                             ^
+    symbol:   class VillagerTradesEvent
+    location: package net.neoforged.neoforge.event.village
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:10: error: cannot find symbol
+  import net.neoforged.neoforge.event.village.WandererTradesEvent;
+                                             ^
+    symbol:   class WandererTradesEvent
+    location: package net.neoforged.neoforge.event.village
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:15: error: cannot find symbol
+      public static void onVillagerTrades(VillagerTradesEvent event) {
+                                          ^
+    symbol:   class VillagerTradesEvent
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:70: error: cannot find symbol
+      public static void onWandererTrades(WandererTradesEvent event) {
+                                          ^
+    symbol:   class WandererTradesEvent
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerGiftGoal.java:8: error: cannot find symbol
+  import net.minecraft.world.entity.npc.Villager;
+                                       ^
+    symbol:   class Villager
+    location: package net.minecraft.world.entity.npc
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerGiftGoal.java:19: error: cannot find symbol
+      private final Villager villager;
+                    ^
+    symbol:   class Villager
+    location: class VillagerGiftGoal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerGiftGoal.java:23: error: cannot find symbol
+      public VillagerGiftGoal(Villager villager) {
+                              ^
+    symbol:   class Villager
+    location: class VillagerGiftGoal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerDanceGoal.java:7: error: cannot find symbol
+  import net.minecraft.world.entity.npc.Villager;
+                                       ^
+    symbol:   class Villager
+    location: package net.minecraft.world.entity.npc
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerDanceGoal.java:13: error: cannot find symbol
+      private final Villager villager;
+                    ^
+    symbol:   class Villager
+    location: class VillagerDanceGoal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerDanceGoal.java:18: error: cannot find symbol
+      public VillagerDanceGoal(Villager villager) {
+                               ^
+    symbol:   class Villager
+    location: class VillagerDanceGoal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerHumGoal.java:8: error: cannot find symbol
+  import net.minecraft.world.entity.npc.Villager;
+                                       ^
+    symbol:   class Villager
+    location: package net.minecraft.world.entity.npc
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerHumGoal.java:13: error: cannot find symbol
+      private final Villager villager;
+                    ^
+    symbol:   class Villager
+    location: class VillagerHumGoal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/ai/VillagerHumGoal.java:16: error: cannot find symbol
+      public VillagerHumGoal(Villager villager) {
+                             ^
+    symbol:   class Villager
+    location: class VillagerHumGoal
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:8: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:23: error: cannot find symbol
+      public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+             ^
+    symbol:   class InteractionResultHolder
+    location: class GiftBoxItem
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:7: error: cannot find symbol
+  import net.minecraft.world.InteractionResultHolder;
+                            ^
+    symbol:   class InteractionResultHolder
+    location: package net.minecraft.world
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:10: error: cannot find symbol
+  import net.minecraft.world.item.Equipable;
+                                 ^
+    symbol:   class Equipable
+    location: package net.minecraft.world.item
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:29: error: cannot find symbol
+      public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+             ^
+    symbol:   class InteractionResultHolder
+    location: class SantaHatItem
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:8: error: cannot find symbol
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+    symbol:   class ResourceLocation
+    location: package net.minecraft.resources
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:13: error: cannot find symbol
+      private static final ResourceLocation SANTA_COAT =
+                           ^
+    symbol:   class ResourceLocation
+    location: class SantaHatLayer<T,M>
+    where T,M are type-variables:
+      T extends LivingEntity declared in class SantaHatLayer
+      M extends EntityModel<T> declared in class SantaHatLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:8: error: cannot find symbol
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+    symbol:   class ResourceLocation
+    location: package net.minecraft.resources
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:13: error: cannot find symbol
+      private final ResourceLocation sweaterTexture;
+                    ^
+    symbol:   class ResourceLocation
+    location: class FestiveOutfitLayer<T,M>
+    where T,M are type-variables:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+      M extends EntityModel<T> declared in class FestiveOutfitLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModSounds.java:4: error: cannot find symbol
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+    symbol:   class ResourceLocation
+    location: package net.minecraft.resources
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:5: error: cannot find symbol
+  import net.minecraft.resources.ResourceLocation;
+                                ^
+    symbol:   class ResourceLocation
+    location: package net.minecraft.resources
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:11: error: cannot find symbol
+  import net.minecraft.world.item.SwordItem;
+                                 ^
+    symbol:   class SwordItem
+    location: package net.minecraft.world.item
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:12: error: cannot find symbol
+  import net.minecraft.world.item.Tiers;
+                                 ^
+    symbol:   class Tiers
+    location: package net.minecraft.world.item
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:35: error: cannot find symbol
+      public static final DeferredItem<SwordItem> COAL_SWORD = ITEMS.register("coal_sword",
+                                       ^
+    symbol:   class SwordItem
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:14: error: cannot find symbol
+  @EventBusSubscriber(modid = FestiveVillagesMod.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                                                 ^
+    symbol:   variable Bus
+    location: @interface EventBusSubscriber
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:83: error: cannot find symbol
+          if (entity instanceof Villager villager) {
+                                ^
+    symbol:   class Villager
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:99: error: cannot find symbol
+          if ((entity instanceof Monster || entity instanceof Pillager)
+                                                              ^
+    symbol:   class Pillager
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:103: error: cannot find symbol
+                  ItemStack coalWeapon = mob instanceof Vindicator
+                                                        ^
+    symbol:   class Vindicator
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:115: error: cannot find symbol
+          if (entity instanceof Chicken chicken && FestiveConfig.CHICKEN_CONFETTI_ENABLED.get()) {
+                                ^
+    symbol:   class Chicken
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:127: error: cannot find symbol
+              if (animal instanceof Sheep sheep) {
+                                    ^
+    symbol:   class Sheep
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:134: error: cannot find symbol
+              if (animal instanceof Wolf wolf) {
+                                    ^
+    symbol:   class Wolf
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModEvents.java:155: error: cannot find symbol
+          if (event.getEntity() instanceof Chicken chicken && FestiveConfig.CHICKEN_CONFETTI_ENABLED.get()) {
+                                           ^
+    symbol:   class Chicken
+    location: class ModEvents
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:17: error: cannot find symbol
+          VillagerProfession profession = event.getType();
+          ^
+    symbol:   class VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:26: error: cannot find symbol
+          if (profession == VillagerProfession.SHEPHERD || profession == VillagerProfession.LEATHERWORKER) {
+                            ^
+    symbol:   variable VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:26: error: cannot find symbol
+          if (profession == VillagerProfession.SHEPHERD || profession == VillagerProfession.LEATHERWORKER) {
+                                                                         ^
+    symbol:   variable VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:39: error: cannot find symbol
+          if (profession == VillagerProfession.FARMER) {
+                            ^
+    symbol:   variable VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:47: error: cannot find symbol
+          if (profession == VillagerProfession.LIBRARIAN || profession == VillagerProfession.CLERIC) {
+                            ^
+    symbol:   variable VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:47: error: cannot find symbol
+          if (profession == VillagerProfession.LIBRARIAN || profession == VillagerProfession.CLERIC) {
+                                                                          ^
+    symbol:   variable VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/event/ModTrades.java:60: error: cannot find symbol
+          if (profession == VillagerProfession.WEAPONSMITH) {
+                            ^
+    symbol:   variable VillagerProfession
+    location: class ModTrades
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:40: error: cannot find symbol
+          return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+                 ^
+    symbol:   variable InteractionResultHolder
+    location: class GiftBoxItem
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:14: error: cannot find symbol
+              ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, "textures/entity/villager/santa_coat.png");
+              ^
+    symbol:   variable ResourceLocation
+    location: class SantaHatLayer<T,M>
+    where T,M are type-variables:
+      T extends LivingEntity declared in class SantaHatLayer
+      M extends EntityModel<T> declared in class SantaHatLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:17: error: cannot find symbol
+          this.sweaterTexture = ResourceLocation.fromNamespaceAndPath(
+                                ^
+    symbol:   variable ResourceLocation
+    location: class FestiveOutfitLayer<T,M>
+    where T,M are type-variables:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+      M extends EntityModel<T> declared in class FestiveOutfitLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModSounds.java:33: error: cannot find symbol
+          ResourceLocation id = ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, name);
+          ^
+    symbol:   class ResourceLocation
+    location: class ModSounds
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModSounds.java:33: error: cannot find symbol
+          ResourceLocation id = ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, name);
+                                ^
+    symbol:   variable ResourceLocation
+    location: class ModSounds
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:36: error: cannot find symbol
+              () -> new SwordItem(Tiers.IRON, new Item.Properties()
+                        ^
+    symbol:   class SwordItem
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:36: error: cannot find symbol
+              () -> new SwordItem(Tiers.IRON, new Item.Properties()
+                                  ^
+    symbol:   variable Tiers
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:38: error: cannot find symbol
+                      .attributes(SwordItem.createAttributes(Tiers.IRON, 2, -2.4f))));
+                                                             ^
+    symbol:   variable Tiers
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:38: error: cannot find symbol
+                      .attributes(SwordItem.createAttributes(Tiers.IRON, 2, -2.4f))));
+                                  ^
+    symbol:   variable SwordItem
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:41: error: cannot find symbol
+              () -> new AxeItem(Tiers.IRON, new Item.Properties()
+                                ^
+    symbol:   variable Tiers
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:43: error: cannot find symbol
+                      .attributes(AxeItem.createAttributes(Tiers.IRON, 5.0f, -3.1f))));
+                                                           ^
+    symbol:   variable Tiers
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:53: error: cannot find symbol
+                  ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, songName)
+                  ^
+    symbol:   variable ResourceLocation
+    location: class ModItems
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:25: error: isClientSide has private access in Level
+          if (!level.isClientSide && level instanceof ServerLevel serverLevel) {
+                    ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:26: error: random has protected access in Level
+              ItemStack reward = pickGift(level.random);
+                                               ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/GiftBoxItem.java:31: error: random has protected access in Level
+                      SoundSource.PLAYERS, 0.9f, 1.0f + level.random.nextFloat() * 0.2f);
+                                                             ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:23: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:33: error: method does not override or implement a method from a supertype
+3 actionable tasks: 3 executed
+      @Override
+      ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:20: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:21: error: method does not override or implement a method from a supertype
+      @Override
+      ^
+  Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:20: error: cannot infer type arguments for SantaHatLayer<>
+              villagerRenderer.addLayer(new SantaHatLayer<>(villagerRenderer));
+                                        ^
+    reason: inference variable T has incompatible bounds
+      equality constraints: VillagerRenderState
+      upper bounds: LivingEntity
+    where T is a type-variable:
+Configuration cache entry stored.
+      T extends LivingEntity declared in class SantaHatLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:23: error: cannot infer type arguments for FestiveOutfitLayer<>
+              cowRenderer.addLayer(new FestiveOutfitLayer<>(cowRenderer, "cow"));
+                                   ^
+    reason: inference variable T has incompatible bounds
+      equality constraints: CowRenderState
+      upper bounds: LivingEntity
+    where T is a type-variable:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:26: error: cannot infer type arguments for FestiveOutfitLayer<>
+              sheepRenderer.addLayer(new FestiveOutfitLayer<>(sheepRenderer, "sheep"));
+                                     ^
+    reason: inference variable T has incompatible bounds
+      equality constraints: SheepRenderState
+      upper bounds: LivingEntity
+    where T is a type-variable:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:29: error: cannot infer type arguments for FestiveOutfitLayer<>
+              pigRenderer.addLayer(new FestiveOutfitLayer<>(pigRenderer, "pig"));
+                                   ^
+    reason: inference variable T has incompatible bounds
+      equality constraints: PigRenderState
+      upper bounds: LivingEntity
+    where T is a type-variable:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:12: error: type argument T#1 is not within bounds of type-variable T#2
+  public class SantaHatLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                           ^
+    where T#1,T#2 are type-variables:
+      T#1 extends LivingEntity declared in class SantaHatLayer
+      T#2 extends EntityRenderState declared in class EntityModel
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:12: error: type argument T is not within bounds of type-variable S
+  public class SantaHatLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                                                   ^
+    where T,S are type-variables:
+      T extends LivingEntity declared in class SantaHatLayer
+      S extends EntityRenderState declared in class RenderLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/SantaHatLayer.java:16: error: type argument T is not within bounds of type-variable S
+      public SantaHatLayer(RenderLayerParent<T, M> parent) {
+                                             ^
+    where T,S are type-variables:
+      T extends LivingEntity declared in class SantaHatLayer
+      S extends EntityRenderState declared in interface RenderLayerParent
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:12: error: type argument T#1 is not within bounds of type-variable T#2
+  public class FestiveOutfitLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                                ^
+    where T#1,T#2 are type-variables:
+      T#1 extends LivingEntity declared in class FestiveOutfitLayer
+      T#2 extends EntityRenderState declared in class EntityModel
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:12: error: type argument T is not within bounds of type-variable S
+  public class FestiveOutfitLayer<T extends LivingEntity, M extends EntityModel<T>> extends RenderLayer<T, M> {
+                                                                                                        ^
+    where T,S are type-variables:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+      S extends EntityRenderState declared in class RenderLayer
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/FestiveOutfitLayer.java:15: error: type argument T is not within bounds of type-variable S
+      public FestiveOutfitLayer(RenderLayerParent<T, M> parent, String mobKey) {
+                                                  ^
+    where T,S are type-variables:
+      T extends LivingEntity declared in class FestiveOutfitLayer
+      S extends EntityRenderState declared in interface RenderLayerParent
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/item/SantaHatItem.java:18: error: cannot find symbol
+  public class SantaHatItem extends Item implements Equipable {
+                                                    ^
+    symbol: class Equipable
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/client/ClientModEvents.java:14: error: cannot find symbol
+  @EventBusSubscriber(modid = FestiveVillagesMod.MOD_ID, bus = EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
+                                                         ^
+    symbol:   method bus()
+    location: @interface EventBusSubscriber
+  /home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/neoforge-mod/src/main/java/net/yuletide/festivevillages/registry/ModItems.java:32: error: cannot find symbol
+                      .fast()
+                      ^
+    symbol:   method fast()
+    location: class Builder
+  93 errors
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 50s
+Error: Process completed with exit code 1.
+
+Run gradle build --no-daemon
+
+Welcome to Gradle 9.4.0!
+
+Here are the highlights of this release:
+ - Java 26 support
+ - Non-class-based JVM tests
+ - Enhanced console progress bar
+
+For more details see https://docs.gradle.org/9.4.0/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.4.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Calculating task graph as no cached configuration is available for tasks: build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798001294069.json
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '/home/runner/work/Festive-Villages-MC-Mods-Packs/Festive-Villages-MC-Mods-Packs/fabric-client/build.gradle' line: 3
+
+* What went wrong:
+Plugin [id: 'net.fabricmc.fabric-loom', version: '1.15.0'] was not found in any of the following sources:
+
+- Gradle Core Plugins (plugin is not in 'org.gradle' namespace)
+- Included Builds (No included builds contain this plugin)
+- Plugin Repositories (could not resolve plugin artifact 'net.fabricmc.fabric-loom:net.fabricmc.fabric-loom.gradle.plugin:1.15.0')
+  Searched in the following repositories:
+    Fabric(https://maven.fabricmc.net/)
+    MavenRepo
+    Gradle Central Plugin Repository
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 11s
+Configuration cache entry stored.
+Error: Process completed with exit code 1.

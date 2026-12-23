@@ -5,7 +5,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.ai.goal.Goal;
 import net.minecraft.world.entity.item.ItemEntity;
-import net.minecraft.world.entity.npc.Villager;
+import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.yuletide.festivevillages.config.FestiveConfig;
@@ -28,7 +28,7 @@ public class VillagerGiftGoal extends Goal {
     @Override
     public boolean canUse() {
         if (villager.isSleeping() || villager.isBaby()) return false;
-        long nextAllowed = villager.getPersistentData().getLong(NBT_GIFT_COOLDOWN);
+        long nextAllowed = villager.getPersistentData().getLongOr(NBT_GIFT_COOLDOWN, 0L);
         if (villager.level().getGameTime() < nextAllowed) return false;
 
         targetPlayer = villager.level().getNearestPlayer(villager, 12.0);

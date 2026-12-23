@@ -1,7 +1,7 @@
 package net.yuletide.festivevillages.registry;
 
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -30,7 +30,7 @@ public final class ModSounds {
             register("music_disc.deck_the_halls");
 
     private static DeferredHolder<SoundEvent, SoundEvent> register(String name) {
-        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, name);
+        Identifier id = Identifier.fromNamespaceAndPath(FestiveVillagesMod.MOD_ID, name);
         return SOUND_EVENTS.register(name, () -> SoundEvent.createVariableRangeEvent(id));
     }
 

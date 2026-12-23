@@ -14,7 +14,6 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.yuletide.festivevillages.config.FestiveConfig;
 import net.yuletide.festivevillages.event.ModEvents;
-import net.yuletide.festivevillages.event.ModTrades;
 import net.yuletide.festivevillages.registry.ModItems;
 import net.yuletide.festivevillages.registry.ModSounds;
 import org.slf4j.Logger;
@@ -52,7 +51,6 @@ public class FestiveVillagesMod {
         modContainer.registerConfig(ModConfig.Type.COMMON, FestiveConfig.SPEC);
 
         NeoForge.EVENT_BUS.register(ModEvents.class);
-        NeoForge.EVENT_BUS.register(ModTrades.class);
 
         LOGGER.info("Festive Villages initialized — happy holidays!");
     }

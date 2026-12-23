@@ -1,0 +1,12 @@
+{
+  "wants": {
+    "id": "minecraft:emerald",
+    "count": 6
+  },
+  "gives": {
+    "id": "festivevillages:gift_box"
+  },
+  "max_uses": 8,
+  "reputation_discount": 0.05,
+  "xp": 10
+}

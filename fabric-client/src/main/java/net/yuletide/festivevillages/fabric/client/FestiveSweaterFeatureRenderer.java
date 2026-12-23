@@ -2,32 +2,31 @@ package net.yuletide.festivevillages.fabric.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.model.EntityModel;
-import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
-import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
+import net.minecraft.resources.Identifier;
 import net.yuletide.festivevillages.fabric.FestiveVillagesFabricClient;
 
-public class FestiveSweaterFeatureRenderer<T extends LivingEntity, M extends EntityModel<T>>
-        extends RenderLayer<T, M> {
+public class FestiveSweaterFeatureRenderer<S extends LivingEntityRenderState, M extends EntityModel<? super S>>
+        extends RenderLayer<S, M> {
 
-    private final ResourceLocation sweaterTexture;
+    private final Identifier sweaterTexture;
 
-    public FestiveSweaterFeatureRenderer(RenderLayerParent<T, M> parent, String mobKey) {
+    public FestiveSweaterFeatureRenderer(RenderLayerParent<S, M> parent, String mobKey) {
         super(parent);
-        this.sweaterTexture = ResourceLocation.fromNamespaceAndPath(
+        this.sweaterTexture = Identifier.fromNamespaceAndPath(
                 FestiveVillagesFabricClient.MOD_ID,
                 "textures/entity/" + mobKey + "/festive_sweater.png"
         );
     }
 
     @Override
-    public void render(PoseStack poseStack, MultiBufferSource buffer, int packedLight,
-                       T entity, float limbSwing, float limbSwingAmount,
-                       float partialTick, float ageInTicks, float netHeadYaw, float headPitch) {
-        if (entity.isInvisible()) return;
-        renderColoredCutoutModel(this.getParentModel(), sweaterTexture, poseStack, buffer,
-                packedLight, entity, 0xFFFFFFFF);
+    public void submit(PoseStack poseStack, SubmitNodeCollector collector, int packedLight,
+                       S state, float yRot, float xRot) {
+        if (state.isInvisible) return;
+        renderColoredCutoutModel(this.getParentModel(), sweaterTexture, poseStack, collector,
+                packedLight, state, 0xFFFFFFFF, state.outlineColor);
     }
 }

@@ -5,7 +5,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.world.InteractionResultHolder;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -20,15 +20,16 @@ public class GiftBoxItem extends Item {
     }
 
     @Override
-    public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+    public InteractionResult use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
-        if (!level.isClientSide && level instanceof ServerLevel serverLevel) {
-            ItemStack reward = pickGift(level.random);
+        if (!level.isClientSide() && level instanceof ServerLevel serverLevel) {
+            RandomSource random = level.getRandom();
+            ItemStack reward = pickGift(random);
             if (!player.getInventory().add(reward)) {
                 player.drop(reward, false);
             }
             serverLevel.playSound(null, player.blockPosition(), ModSounds.GIFT_CHIME.get(),
-                    SoundSource.PLAYERS, 0.9f, 1.0f + level.random.nextFloat() * 0.2f);
+                    SoundSource.PLAYERS, 0.9f, 1.0f + random.nextFloat() * 0.2f);
             serverLevel.sendParticles(ParticleTypes.HAPPY_VILLAGER,
                     player.getX(), player.getY() + 1.2, player.getZ(), 18, 0.5, 0.5, 0.5, 0.1);
             serverLevel.sendParticles(ParticleTypes.FIREWORK,
@@ -37,7 +38,7 @@ public class GiftBoxItem extends Item {
                 stack.shrink(1);
             }
         }
-        return InteractionResultHolder.sidedSuccess(stack, level.isClientSide());
+        return InteractionResult.SUCCESS;
     }
 
     private static ItemStack pickGift(RandomSource random) {

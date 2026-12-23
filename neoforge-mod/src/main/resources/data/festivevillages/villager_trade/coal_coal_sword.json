@@ -1,0 +1,12 @@
+{
+  "wants": {
+    "id": "minecraft:coal",
+    "count": 12
+  },
+  "gives": {
+    "id": "festivevillages:coal_sword"
+  },
+  "max_uses": 6,
+  "reputation_discount": 0.05,
+  "xp": 8
+}

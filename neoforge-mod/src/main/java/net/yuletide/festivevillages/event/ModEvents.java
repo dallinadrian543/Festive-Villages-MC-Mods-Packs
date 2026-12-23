@@ -8,14 +8,14 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.entity.EquipmentSlot;
+import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.animal.Animal;
-import net.minecraft.world.entity.animal.Chicken;
-import net.minecraft.world.entity.animal.Sheep;
-import net.minecraft.world.entity.animal.Wolf;
+import net.minecraft.world.entity.animal.chicken.Chicken;
+import net.minecraft.world.entity.animal.sheep.Sheep;
 import net.minecraft.world.entity.monster.Monster;
-import net.minecraft.world.entity.monster.Pillager;
-import net.minecraft.world.entity.monster.Vindicator;
-import net.minecraft.world.entity.npc.Villager;
+import net.minecraft.world.entity.monster.illager.Pillager;
+import net.minecraft.world.entity.monster.illager.Vindicator;
+import net.minecraft.world.entity.npc.villager.Villager;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.ItemStack;
@@ -31,22 +31,19 @@ import net.yuletide.festivevillages.config.FestiveConfig;
 import net.yuletide.festivevillages.registry.ModItems;
 import net.yuletide.festivevillages.registry.ModSounds;
 import net.yuletide.festivevillages.world.VillageDecorationHandler;
-import org.joml.Vector3f;
-
-import java.util.List;
 
 public final class ModEvents {
     private static final String NBT_INIT = "FestiveVillagesInit";
     private static final String NBT_CHICKEN_FUSE = "FestiveChickenFuse";
     private static final String NBT_PLAYER_HAT_GIVEN = "FestiveStarterHatGiven";
 
-    private static final List<Vector3f> CONFETTI_COLORS = List.of(
-            new Vector3f(0.86f, 0.15f, 0.15f), // crimson
-            new Vector3f(0.09f, 0.64f, 0.29f), // evergreen
-            new Vector3f(0.98f, 0.80f, 0.08f), // gold
-            new Vector3f(0.22f, 0.74f, 0.97f), // frost blue
-            new Vector3f(1.00f, 1.00f, 1.00f)  // snow white
-    );
+    private static final int[] CONFETTI_COLORS = new int[]{
+            0xDC2626, // crimson
+            0x16A34A, // evergreen
+            0xFACC15, // gold
+            0x38BDF8, // frost blue
+            0xFFFFFF  // snow white
+    };
 
     @SubscribeEvent
     public static void onPlayerLoggedIn(PlayerEvent.PlayerLoggedInEvent event) {
@@ -62,7 +59,7 @@ public final class ModEvents {
 
     private static void giveDefaultSantaHat(Player player) {
         if (!FestiveConfig.GIVE_STARTER_SANTA_HAT.get()) return;
-        if (!player.getPersistentData().getBoolean(NBT_PLAYER_HAT_GIVEN)) {
+        if (!player.getPersistentData().getBooleanOr(NBT_PLAYER_HAT_GIVEN, false)) {
             equipSantaHatIfEmpty(player);
             player.getPersistentData().putBoolean(NBT_PLAYER_HAT_GIVEN, true);
         }
@@ -81,7 +78,7 @@ public final class ModEvents {
 
         // 1. Villagers: Santa Hat + continuous humming + dancing + gift-giving AI + decorate nearby village bell
         if (entity instanceof Villager villager) {
-            if (!villager.getPersistentData().getBoolean(NBT_INIT)) {
+            if (!villager.getPersistentData().getBooleanOr(NBT_INIT, false)) {
                 villager.getPersistentData().putBoolean(NBT_INIT, true);
                 villager.setItemSlot(EquipmentSlot.HEAD, new ItemStack(ModItems.SANTA_HAT.get()));
                 villager.setDropChance(EquipmentSlot.HEAD, 0.0f);
@@ -97,9 +94,9 @@ public final class ModEvents {
 
         // 2. Hostile mobs: equip Coal ("From Santa") weapons
         if ((entity instanceof Monster || entity instanceof Pillager)
-                && !entity.getPersistentData().getBoolean(NBT_INIT)) {
+                && !entity.getPersistentData().getBooleanOr(NBT_INIT, false)) {
             entity.getPersistentData().putBoolean(NBT_INIT, true);
-            if (entity instanceof net.minecraft.world.entity.Mob mob) {
+            if (entity instanceof Mob mob) {
                 ItemStack coalWeapon = mob instanceof Vindicator
                         ? new ItemStack(ModItems.COAL_AXE.get())
                         : new ItemStack(ModItems.COAL_SWORD.get());
@@ -119,8 +116,8 @@ public final class ModEvents {
             }
         }
 
-        // 4. Peaceful mobs: festive outfit metadata + dyed wool/collar variations
-        if (entity instanceof Animal animal && !animal.getPersistentData().getBoolean(NBT_INIT)) {
+        // 4. Peaceful mobs: festive outfit metadata + dyed wool variations
+        if (entity instanceof Animal animal && !animal.getPersistentData().getBooleanOr(NBT_INIT, false)) {
             animal.getPersistentData().putBoolean(NBT_INIT, true);
             int outfitIdx = Math.abs(animal.getUUID().hashCode()) % 3;
             animal.getPersistentData().putInt("FestiveOutfitVariant", outfitIdx);
@@ -130,9 +127,6 @@ public final class ModEvents {
                     case 1 -> DyeColor.GREEN;
                     default -> DyeColor.WHITE;
                 });
-            }
-            if (animal instanceof Wolf wolf) {
-                wolf.setCollarColor(outfitIdx == 0 ? DyeColor.RED : DyeColor.LIME);
             }
         }
     }
@@ -154,12 +148,12 @@ public final class ModEvents {
         // 10-second exploding confetti chickens
         if (event.getEntity() instanceof Chicken chicken && FestiveConfig.CHICKEN_CONFETTI_ENABLED.get()) {
             if (!chicken.getPersistentData().contains(NBT_CHICKEN_FUSE)) return;
-            int fuse = chicken.getPersistentData().getInt(NBT_CHICKEN_FUSE) - 1;
+            int fuse = chicken.getPersistentData().getIntOr(NBT_CHICKEN_FUSE, 0) - 1;
             chicken.getPersistentData().putInt(NBT_CHICKEN_FUSE, fuse);
 
             // Warning sparkles during final 3 seconds
             if (fuse <= 60 && fuse > 0 && fuse % 8 == 0) {
-                Vector3f color = CONFETTI_COLORS.get(chicken.getRandom().nextInt(CONFETTI_COLORS.size()));
+                int color = CONFETTI_COLORS[chicken.getRandom().nextInt(CONFETTI_COLORS.length)];
                 serverLevel.sendParticles(new DustParticleOptions(color, 1.1f),
                         chicken.getX(), chicken.getY() + 0.65, chicken.getZ(),
                         4, 0.22, 0.22, 0.22, 0.02);
@@ -184,7 +178,7 @@ public final class ModEvents {
                 SoundSource.NEUTRAL, 1.1f, 0.95f + chicken.getRandom().nextFloat() * 0.2f);
 
         // Multi-colored festive confetti shower
-        for (Vector3f color : CONFETTI_COLORS) {
+        for (int color : CONFETTI_COLORS) {
             level.sendParticles(new DustParticleOptions(color, 1.6f),
                     x, y + 0.3, z, 24, 0.9, 0.8, 0.9, 0.16);
         }
