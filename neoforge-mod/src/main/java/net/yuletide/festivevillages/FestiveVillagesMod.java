@@ -48,7 +48,7 @@ public class FestiveVillagesMod {
         ModSounds.SOUND_EVENTS.register(modEventBus);
         CREATIVE_TABS.register(modEventBus);
 
-        modContainer.registerConfig(ModConfig.Type.COMMON, FestiveConfig.SPEC);
+        modContainer.registerConfig(ModConfig.Type.SYNCED, FestiveConfig.SPEC);
 
         NeoForge.EVENT_BUS.register(ModEvents.class);
 

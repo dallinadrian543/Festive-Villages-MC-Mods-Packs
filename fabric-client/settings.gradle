@@ -10,4 +10,12 @@ pluginManagement {
     }
 }
 
+gradle.beforeProject { proj ->
+    proj.repositories.withType(org.gradle.api.artifacts.repositories.MavenArtifactRepository).configureEach { repo ->
+        if (repo.url != null && repo.url.toString().contains('repo.maven.apache.org/maven2')) {
+            repo.setUrl(proj.uri('https://maven-central.storage-download.googleapis.com/maven2/'))
+        }
+    }
+}
+
 rootProject.name = 'festive-villages-fabric-client'

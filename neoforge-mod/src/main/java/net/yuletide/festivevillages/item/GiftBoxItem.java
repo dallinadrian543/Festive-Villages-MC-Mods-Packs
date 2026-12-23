@@ -6,6 +6,7 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.world.entity.item.ItemEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -26,7 +27,15 @@ public class GiftBoxItem extends Item {
             RandomSource random = level.getRandom();
             ItemStack reward = pickGift(random);
             if (!player.getInventory().add(reward)) {
-                player.drop(reward, false);
+                ItemEntity dropped = new ItemEntity(
+                        serverLevel,
+                        player.getX(),
+                        player.getY() + 0.5,
+                        player.getZ(),
+                        reward
+                );
+                dropped.setNoPickUpDelay();
+                serverLevel.addFreshEntity(dropped);
             }
             serverLevel.playSound(null, player.blockPosition(), ModSounds.GIFT_CHIME.get(),
                     SoundSource.PLAYERS, 0.9f, 1.0f + random.nextFloat() * 0.2f);
