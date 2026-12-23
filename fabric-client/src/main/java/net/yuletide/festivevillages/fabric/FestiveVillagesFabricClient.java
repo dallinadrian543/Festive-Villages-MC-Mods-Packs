@@ -12,7 +12,6 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
-import net.minecraft.world.entity.EntityType;
 import net.yuletide.festivevillages.fabric.client.FestiveSweaterFeatureRenderer;
 import net.yuletide.festivevillages.fabric.client.SantaHatFeatureRenderer;
 import org.slf4j.Logger;
@@ -36,15 +35,15 @@ public class FestiveVillagesFabricClient implements ClientModInitializer {
 
         LivingEntityRenderLayerRegistrationCallback.EVENT.register(
                 (entityType, renderer, helper, context) -> {
-                    if (entityType == EntityType.VILLAGER && renderer instanceof VillagerRenderer villagerRenderer) {
+                    if (renderer instanceof VillagerRenderer villagerRenderer) {
                         helper.register((RenderLayer) new SantaHatFeatureRenderer<>(villagerRenderer));
                     } else if (renderer instanceof AvatarRenderer<?> avatarRenderer) {
                         helper.register((RenderLayer) new SantaHatFeatureRenderer<>(avatarRenderer));
-                    } else if (entityType == EntityType.COW && renderer instanceof CowRenderer cowRenderer) {
+                    } else if (renderer instanceof CowRenderer cowRenderer) {
                         helper.register((RenderLayer) new FestiveSweaterFeatureRenderer<>(cowRenderer, "cow"));
-                    } else if (entityType == EntityType.SHEEP && renderer instanceof SheepRenderer sheepRenderer) {
+                    } else if (renderer instanceof SheepRenderer sheepRenderer) {
                         helper.register((RenderLayer) new FestiveSweaterFeatureRenderer<>(sheepRenderer, "sheep"));
-                    } else if (entityType == EntityType.PIG && renderer instanceof PigRenderer pigRenderer) {
+                    } else if (renderer instanceof PigRenderer pigRenderer) {
                         helper.register((RenderLayer) new FestiveSweaterFeatureRenderer<>(pigRenderer, "pig"));
                     }
                 }

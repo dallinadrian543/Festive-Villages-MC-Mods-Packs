@@ -6,9 +6,9 @@ A cross-platform Minecraft holiday mod suite and companion Bedrock Resource/Beha
 
 | Platform | Target Version | Runtime / API | Artifact |
 | :--- | :--- | :--- | :--- |
-| **NeoForge Server** | `26.*` (`26.1.2.130`) | Java 25 · ModDevGradle `2.0.151` | `festivevillages-1.0.0.jar` |
-| **NeoForge Client** | `26.*` (`26.1.2.130`) | Java 25 · Unobfuscated | `festivevillages-1.0.0.jar` |
-| **Fabric Client** | `26.*` (`>=26.0 <27.0`) | Java 25 · Loom `1.20.2` · Fabric API `0.155.5+26.1.2` | `festivevillages-fabric-client-1.0.0.jar` |
+| **NeoForge Server** | `26.*` (`26.3.0.119`) | Java 25 · ModDevGradle `2.0.151` | `festivevillages-1.0.0.jar` |
+| **NeoForge Client** | `26.*` (`26.3.0.119`) | Java 25 · Unobfuscated | `festivevillages-1.0.0.jar` |
+| **Fabric Client** | `26.*` (`>=26.0 <27.0`) | Java 25 · Loom `1.20.2` · Fabric API `0.170.0+26.3` | `festivevillages-fabric-client-1.0.0.jar` |
 | **Bedrock (Geyser / BDS)** | `26.0+` (latest) | `min_engine_version: [26,0,0]` · `@minecraft/server 2.0.0` | `FestiveVillages.mcaddon` |
 
 ## Features
@@ -50,9 +50,9 @@ Push to `main` or push a version tag (`v1.0.0`) to trigger **4 parallel build jo
 ## Installation
 
 ### Option A: NeoForge 26.* Server + Cross-Play Clients
-1. Install **NeoForge 26.*** (`26.1.2.130`, Java 25) on your server and put `festivevillages-1.0.0.jar` in `mods/`.
+1. Install **NeoForge 26.*** (`26.3.0.119`, Java 25) on your server and put `festivevillages-1.0.0.jar` in `mods/`.
 2. **NeoForge Client 26.*** players: drop `festivevillages-1.0.0.jar` into `mods/`.
-3. **Fabric Client 26.*** players: drop `festivevillages-fabric-client-1.0.0.jar` and Fabric API (`0.155.5+26.1.2+`) into `mods/`.
+3. **Fabric Client 26.*** players: drop `festivevillages-fabric-client-1.0.0.jar` and Fabric API (`0.170.0+26.3+`) into `mods/`.
 4. **Bedrock 26.0+ (Geyser)**: install **Geyser-NeoForge** and **Floodgate-NeoForge**, copy `FestiveVillages_RP.mcpack` into `config/Geyser-NeoForge/packs/`, and copy `geyser-config/custom_mappings/festive_villages.json` into `config/Geyser-NeoForge/custom_mappings/`.
 
 ### Option B: Standalone Bedrock 26.0+ World / BDS

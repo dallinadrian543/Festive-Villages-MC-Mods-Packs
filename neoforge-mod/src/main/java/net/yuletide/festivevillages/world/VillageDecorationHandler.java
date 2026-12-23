@@ -2,7 +2,10 @@ package net.yuletide.festivevillages.world;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.Heightmap;
@@ -12,6 +15,11 @@ import java.util.concurrent.ConcurrentHashMap;
 
 public final class VillageDecorationHandler {
     private static final Set<Long> DECORATED_REGIONS = ConcurrentHashMap.newKeySet();
+
+    private static BlockState vanillaBlockState(String id) {
+        Block block = BuiltInRegistries.BLOCK.getValue(Identifier.withDefaultNamespace(id));
+        return block.defaultBlockState();
+    }
 
     public static void tryDecorateNear(ServerLevel level, BlockPos villagerPos) {
         long regionKey = (((long) (villagerPos.getX() >> 6)) << 32) ^ ((villagerPos.getZ() >> 6) & 0xFFFFFFFFL);
@@ -27,6 +35,8 @@ public final class VillageDecorationHandler {
         int treeY = level.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, treeX, treeZ);
         buildChristmasTree(level, new BlockPos(treeX, treeY, treeZ));
 
+        BlockState redWool = vanillaBlockState("red_wool");
+
         // String warm lantern garlands along four cardinal posts
         for (Direction dir : Direction.Plane.HORIZONTAL) {
             BlockPos postBase = center.relative(dir, 5);
@@ -35,7 +45,7 @@ public final class VillageDecorationHandler {
             if (level.getBlockState(p).isAir()) {
                 level.setBlockAndUpdate(p, Blocks.SPRUCE_FENCE.defaultBlockState());
                 level.setBlockAndUpdate(p.above(1), Blocks.SPRUCE_FENCE.defaultBlockState());
-                level.setBlockAndUpdate(p.above(2), Blocks.RED_WOOL.defaultBlockState());
+                level.setBlockAndUpdate(p.above(2), redWool);
                 level.setBlockAndUpdate(p.above(3), Blocks.LANTERN.defaultBlockState());
             }
         }
@@ -52,11 +62,14 @@ public final class VillageDecorationHandler {
     }
 
     private static void buildChristmasTree(ServerLevel level, BlockPos base) {
+        BlockState redWool = vanillaBlockState("red_wool");
+        BlockState greenWool = vanillaBlockState("green_wool");
+
         // Trunk
         for (int i = 0; i < 6; i++) {
             level.setBlockAndUpdate(base.above(i), Blocks.SPRUCE_LOG.defaultBlockState());
         }
-        // Conical spruce layers with alternating red/green ornaments
+        // Conical spruce layers with alternating red/gold ornaments
         for (int layer = 0; layer < 4; layer++) {
             int y = base.getY() + 2 + layer;
             int radius = Math.max(1, 3 - layer);
@@ -67,7 +80,7 @@ public final class VillageDecorationHandler {
                     if (dx == 0 && dz == 0) continue;
                     boolean ornament = Math.abs(dx) == radius && Math.abs(dz) == radius;
                     BlockState state = ornament
-                            ? ((layer % 2 == 0) ? Blocks.RED_WOOL : Blocks.GOLD_BLOCK).defaultBlockState()
+                            ? ((layer % 2 == 0) ? redWool : Blocks.GOLD_BLOCK.defaultBlockState())
                             : Blocks.SPRUCE_LEAVES.defaultBlockState();
                     level.setBlockAndUpdate(leafPos, state);
                 }
@@ -77,8 +90,8 @@ public final class VillageDecorationHandler {
         level.setBlockAndUpdate(base.above(6), Blocks.GLOWSTONE.defaultBlockState());
 
         // Wrapped presents around the tree base
-        level.setBlockAndUpdate(base.offset(1, 0, 1), Blocks.RED_WOOL.defaultBlockState());
-        level.setBlockAndUpdate(base.offset(-1, 0, 1), Blocks.GREEN_WOOL.defaultBlockState());
+        level.setBlockAndUpdate(base.offset(1, 0, 1), redWool);
+        level.setBlockAndUpdate(base.offset(-1, 0, 1), greenWool);
         level.setBlockAndUpdate(base.offset(1, 0, -1), Blocks.GOLD_BLOCK.defaultBlockState());
     }
 

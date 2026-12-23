@@ -5,7 +5,6 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.JukeboxSong;
 import net.minecraft.world.item.Rarity;
@@ -45,8 +44,10 @@ public final class ModItems {
                     .sword(ToolMaterial.IRON, 2.0f, -2.4f)
                     .durability(210)));
 
-    public static final DeferredItem<AxeItem> COAL_AXE = ITEMS.registerItem("coal_axe",
-            props -> new AxeItem(ToolMaterial.IRON, 5.0f, -3.1f, props.durability(210)));
+    public static final DeferredItem<Item> COAL_AXE = ITEMS.registerItem("coal_axe",
+            props -> new Item(props
+                    .axe(ToolMaterial.IRON, 5.0f, -3.1f)
+                    .durability(210)));
 
     public static final DeferredItem<Item> DISC_JINGLE_BELLS = registerDisc("music_disc_jingle_bells", "jingle_bells");
     public static final DeferredItem<Item> DISC_SILENT_NIGHT = registerDisc("music_disc_silent_night", "silent_night");
